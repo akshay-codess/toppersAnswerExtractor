@@ -1,0 +1,27 @@
+# Downloaded source PDFs (too large, from external sources)
+downloads/
+
+# Generated output PDFs
+output/
+
+# Temporary/intermediate images
+temp_images/
+
+# Generated/computed data files
+data/extracted_questions.json
+data/ocr_results_*.json
+data/ocr_*_*.json
+data/ocr_*_log.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
